@@ -1,0 +1,7 @@
+{
+  "name": "kanken-exams",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build.py"
+  }
+}
